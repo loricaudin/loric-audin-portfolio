@@ -1,14 +1,97 @@
+import { useTranslation } from 'react-i18next';
 import Section from '../Section'
 import Competence from './Competence'
 import './Competence.scss'
 
-export default function Competences({}) {
+export default function Competences() {
+    const { t } = useTranslation();
     return <>
         <a className="lien-section" id="competences"></a>
         <Section classe="competences">
-            <h1>Mes compétences</h1>
+            <h1>{t('main.competences.titre')}</h1>
             <div>
                 <div className="liste-competences">
+                    <h2>{t('main.competences.techniques.titre')}</h2>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.101.titre')}
+                        codeCompetence={"technique_101"}>
+                        <p>{t('main.competences.techniques.101.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.102.titre')}
+                        codeCompetence={"technique_102"}>
+                        <p>{t('main.competences.techniques.102.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.103.titre')}
+                        codeCompetence={"technique_103"}>
+                        <p>{t('main.competences.techniques.103.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.104.titre')}
+                        codeCompetence={"technique_104"}>
+                        <p>{t('main.competences.techniques.104.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.105.titre')}
+                        codeCompetence={"technique_105"}>
+                        <p>{t('main.competences.techniques.105.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.106.titre')}
+                        codeCompetence={"technique_106"}>
+                        <p>{t('main.competences.techniques.106.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.107.titre')}
+                        codeCompetence={"technique_107"}>
+                        <p>{t('main.competences.techniques.107.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.151.titre')}
+                        codeCompetence={"technique_151"}>
+                        <p>{t('main.competences.techniques.151.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.techniques.161.titre')}
+                        codeCompetence={"technique_161"}>
+                        <p>{t('main.competences.techniques.161.description')}</p>
+                    </Competence>
+                </div>
+                <div className="liste-competences">
+                    <h2>{t('main.competences.transversales.titre')}</h2>
+                    <Competence
+                        intituleCompetence={t('main.competences.transversales.201.titre')}
+                        codeCompetence={"technique_201"}>
+                        <p>{t('main.competences.transversales.201.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.transversales.202.titre')}
+                        codeCompetence={"technique_202"}>
+                        <p>{t('main.competences.transversales.202.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.transversales.211.titre')}
+                        codeCompetence={"technique_211"}>
+                        <p>{t('main.competences.transversales.211.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.transversales.212.titre')}
+                        codeCompetence={"technique_212"}>
+                        <p>{t('main.competences.transversales.212.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.transversales.291.titre')}
+                        codeCompetence={"technique_291"}>
+                        <p>{t('main.competences.transversales.291.description')}</p>
+                    </Competence>
+                    <Competence
+                        intituleCompetence={t('main.competences.transversales.292.titre')}
+                        codeCompetence={"technique_292"}>
+                        <p>{t('main.competences.transversales.292.description')}</p>
+                    </Competence>
+                </div>
+                {/* <div className="liste-competences">
                     <h2>Compétences BUT</h2>
                     <Competence
                         intituleCompetence={"Réaliser un développement d’application"}
@@ -102,7 +185,7 @@ export default function Competences({}) {
                             <li>Niveau 3 : Manager une équipe informatique</li>
                         </ul>
                     </Competence>
-                </div>
+                </div> */}
             </div>
         </Section>
     </>

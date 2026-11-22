@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 import './Projet.scss';
 
-export default function Projet({ nomProjet, icone, anneeCreation, type, description, lienTelechargement, lienSite, lienCodeSource, lienCodeSourceFront, lienCodeSourceBack, listeImages, listeCompetences, listeTechnologies }) {
+export default function Projet({ nomProjet, icone, dateSortie, type, description, lienTelechargement, lienSite, lienCodeSource, lienCodeSourceFront, lienCodeSourceBack, listeImages, listeCompetences, listeTechnologies }) {
     const [indexDiaporama, setIndexDiaporama] = useState(0);
     const [imageEnCoursDeChangement, setImageEnCoursDeChangement] = useState(false);
     const diaporamaRef = useRef(null);
@@ -71,7 +71,7 @@ export default function Projet({ nomProjet, icone, anneeCreation, type, descript
             <div className="projet">
                 <div>
                     <h1>{nomProjet}</h1>
-                    <h2>Année de création : {anneeCreation}</h2>
+                    <h2>Année de création : {dateSortie}</h2>
                     {(listeTechnologies) && (
                         <h3>Technologies :
                         {
@@ -81,14 +81,14 @@ export default function Projet({ nomProjet, icone, anneeCreation, type, descript
                         }
                     </h3>)}
                     <p>{description}</p>
-                    {(listeCompetences) && (
+                    {/* {(listeCompetences) && (
                         <h3>Compétences associées au projet : 
                         {
                             listeCompetences.map((competence, index) => (
                                 <a key={index} className="competence-associee" href={"#" + competence}>{competence}</a>
                             ))
                         }
-                    </h3>)}
+                    </h3>)} */}
                     <div className="projet-action">
                         {lienTelechargement && <a href={lienTelechargement} target="_blank"><button>Télécharger l'application</button></a>}
                         {lienSite && <a href={lienSite} target="_blank"><button>Visiter le site</button></a>}

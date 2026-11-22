@@ -9,14 +9,40 @@ import Contact from './contact/Contact'
 import Decorations from './decors/Decorations'
 import Header from "./Header"
 import Footer from "./Footer"
-import { Suspense } from 'react';
-import { useTranslation } from 'react-i18next'
+import { useEffect } from 'react';
+
+function estAppareilPerformant() {
+  try {
+    if (
+      navigator.hardwareConcurrency >= 8 &&
+      (navigator.deviceMemory == undefined || navigator.deviceMemory >= 8)
+    ) {
+      return true;
+    }
+  } catch (e) {
+    console.log(`Erreur de mesure des performances : ${e}`)
+  }
+  return false;
+}
 
 function App() {
 
-  if (window.matchMedia("(prefers-color-scheme: dark)").matches == true) {
-    document.body.className = "sombre anime";
-  }
+  
+
+  useEffect(() => {
+    const classes = [];
+
+    if (window.matchMedia("(prefers-color-scheme: dark)").matches == true) {
+      classes.push("sombre");
+    }
+
+
+    if (estAppareilPerformant()) {
+      classes.push("anime");
+    }
+
+    document.body.className = classes.join(" ");
+  }, []);
 
   return (
     <>
@@ -37,12 +63,4 @@ function App() {
   )
 }
 
-//export default App
-export default function WrappedApp() {
-  const { t } = useTranslation();
-  return (
-    <Suspense fallback={t('chargement.texte')}>
-      <App />
-    </Suspense>
-  )
-}
+export default App;

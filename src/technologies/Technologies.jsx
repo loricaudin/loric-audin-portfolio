@@ -1,15 +1,17 @@
 import "./Technologie.scss";
 import Technologie from "./Technologie";
 import Section from "../Section";
+import { useTranslation } from "react-i18next";
 
 export default function Technologies() {
+    const { t } = useTranslation();
     return <>
         <a className="lien-section" id="technologies"></a>
         <Section classe="technologies">
-            <h1>Mes technologies</h1>
+            <h1>{t('main.technologies.titre')}</h1>
             <div>
                 <div className="liste-technologies">
-                    <h2>Les langages de programmation d'applications</h2>
+                    <h2>{t('main.technologies.langages_programmation.applications.titre')}</h2>
                     <div>
                         <Technologie
                             nom={"Python"}
@@ -34,7 +36,7 @@ export default function Technologies() {
                             couleur={"rgb(0, 89, 157)"}
                         />
                         <Technologie
-                            nom={"C# (Marque déposée par Microsoft)"}
+                            nom={"C# (Copyright Microsoft)"}
                             texte={"C#"}
                             type={"application"}
                             maitrise={20}
@@ -48,14 +50,14 @@ export default function Technologies() {
                             couleur={"rgb(249, 183, 60)"}
                         />
                         <Technologie
-                            nom={"Microsoft Visual Basic (Marque déposée)"}
+                            nom={"Microsoft Visual Basic (Copyright Microsoft)"}
                             texte={"Visual Basic"}
                             type={"application"}
                             maitrise={70}
                             couleur={""}
                         />
                         <Technologie
-                            nom={"Android Java et Kotlin (Marques déposées)"}
+                            nom={"Android Java/Kotlin (Copyright Google)"}
                             texte={"Android Java et Kotlin"}
                             type={"mobile"}
                             maitrise={70}
@@ -64,7 +66,7 @@ export default function Technologies() {
                     </div>
                 </div>
                 <div className="liste-technologies">
-                    <h2>Les langages de programmation web</h2>
+                    <h2>{t('main.technologies.langages_programmation.web.titre')}</h2>
                     <div>
                         <Technologie
                             nom={"HTML"}
@@ -88,7 +90,7 @@ export default function Technologies() {
                             couleur={"rgb(247, 223, 30)"}
                         />
                         <Technologie
-                            nom={"TypeScript (Marque déposée par Microsoft)"}
+                            nom={"TypeScript (Copyright Microsoft)"}
                             texte={"TypeScript"}
                             type={"web"}
                             maitrise={70}
@@ -134,7 +136,7 @@ export default function Technologies() {
                             couleur={"rgb(255, 151, 174)"}
                         />
                         <Technologie
-                            nom={"Spring (Marque déposée par Broadcom)"}
+                            nom={"Spring (Copyright Broadcom)"}
                             texte={"Spring"}
                             icone={"spring"}
                             type={"web-back"}
@@ -142,7 +144,7 @@ export default function Technologies() {
                             couleur={"rgb(152, 225, 93)"}
                         />
                         <Technologie
-                            nom={"Spring Boot (Marque déposée par Broadcom)"}
+                            nom={"Spring Boot (Copyright Broadcom)"}
                             texte={"Spring Boot"}
                             icone={"springboot"}
                             type={"web-back"}
@@ -221,7 +223,7 @@ export default function Technologies() {
                     </div>
                 </div>
                 <div className="liste-technologies">
-                    <h2>Bases de données</h2>
+                    <h2>{t('main.technologies.bdd.titre')}</h2>
                     <div>
                         <Technologie
                             nom={"MySQL"}
@@ -231,7 +233,7 @@ export default function Technologies() {
                             couleur={"rgb(253, 183, 70)"}
                         />
                         <Technologie
-                            nom={"PostgreSQL (Marque déposée par Postgres)"}
+                            nom={"PostgreSQL (Copyright Postgres)"}
                             texte={"PostgreSQL"}
                             type={"baseDeDonnees"}
                             icone={"postgresql"}
@@ -239,14 +241,14 @@ export default function Technologies() {
                             couleur={"rgb(87, 129, 164)"}
                         />
                         <Technologie
-                            nom={"Oracle Database (Marque déposée par Oracle)"}
+                            nom={"Oracle Database (Copyright Oracle)"}
                             texte={"Oracle Database"}
                             type={"baseDeDonnees"}
                             maitrise={90}
                             couleur={"rgb(255, 0, 0)"}
                         />
                         <Technologie
-                            nom={"Microsoft SQL Server (Marque déposée par Microsoft)"}
+                            nom={"Microsoft SQL Server (Copyright Microsoft)"}
                             texte={"Microsoft SQL Server"}
                             type={"baseDeDonnees"}
                             maitrise={80}
@@ -260,14 +262,14 @@ export default function Technologies() {
                             couleur={"rgb(55, 181, 237)"}
                         />
                         <Technologie
-                            nom={"MongoDB (Marque déposée)"}
+                            nom={"MongoDB (Copyright MongoDB)"}
                             texte={"MongoDB"}
                             type={"baseDeDonnees"}
                             maitrise={70}
                             couleur={"rgb(108, 172, 72)"}
                         />
                         <Technologie
-                            nom={"Neo4j (Marque déposée)"}
+                            nom={"Neo4j (Copyright Neo4J)"}
                             texte={"Neo4j"}
                             type={"baseDeDonnees"}
                             maitrise={60}
@@ -284,7 +286,7 @@ export default function Technologies() {
                     </div>
                 </div>
                 <div className="liste-technologies">
-                    <h2>Autres technologies</h2>
+                    <h2>{t('main.technologies.autres.titre')}</h2>
                     <div>
                         <Technologie
                             nom={"Docker"}
@@ -301,14 +303,14 @@ export default function Technologies() {
                             couleur={"rgb(255, 116, 94)"}
                         />
                         <Technologie
-                            nom={"WinCC (Marque déposée par Siemens)"}
+                            nom={"WinCC (Copyright Siemens)"}
                             texte={"WinCC"}
                             type={"application de supervision"}
                             maitrise={90}
                             couleur={"#26bfc6"}
                         />
                         <Technologie
-                            nom={"AVEVA Plant Scada et Cicode (Marque déposée par Schneider)"}
+                            nom={"AVEVA Plant Scada + Cicode (Copyright Schneider)"}
                             texte={"AVEVA Plant Scada"}
                             type={"application de supervision"}
                             maitrise={80}

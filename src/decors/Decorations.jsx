@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Carre from "./Carre";
 import "./Decorations.scss"
 
@@ -6,11 +6,11 @@ const NB_CARRES_ACCUEIL = 10;
 const NB_CARRES_PAGE = 100;
 const listeCarres = [];
 
-export default function Decorations({}) {
+export default function Decorations() {
 
     const [fondCarres, setFondCarres] = useState([]);
 
-    if (listeCarres != []) {
+    useEffect (() => {
         setTimeout(() => {
             for (let i = 0; i < NB_CARRES_ACCUEIL; i++) {
                 listeCarres.push({
@@ -30,17 +30,17 @@ export default function Decorations({}) {
 
             setFondCarres(listeCarres);
         }, 1000)
-    }
-
-    
+    }, []);
     
     return <>
         <div className="fond"></div>
-        {fondCarres.map((carre, index) => (
-            (index % 2 === 0) ?
-                <Carre key={index} taille={carre["taille"] + "px"} x={"calc(" + carre["x"] + "vw - 100px)"} y={"calc(" + carre["y"] + "px - 100px)"}/>
-            :
-                <Carre key={index} taille={carre["taille"] + "px"} x={"calc(" + carre["x"] + "vw - 100px)"} y={"calc(" + carre["y"] + "px - 100px)"} couleur="white"/>
-        ))}
+        <div className="liste-carres">
+            {fondCarres.map((carre, index) => (
+                (index % 2 === 0) ?
+                    <Carre key={index} taille={carre["taille"] + "px"} x={"calc(" + carre["x"] + "vw - 100px)"} y={"calc(" + carre["y"] + "px - 100px)"}/>
+                :
+                    <Carre key={index} taille={carre["taille"] + "px"} x={"calc(" + carre["x"] + "vw - 100px)"} y={"calc(" + carre["y"] + "px - 100px)"} couleur="white"/>
+            ))}
+        </div>
     </>;
 }

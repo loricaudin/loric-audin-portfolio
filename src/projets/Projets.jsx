@@ -1,49 +1,39 @@
+import { useTranslation } from "react-i18next";
 import Section from "../Section";
 import Projet from "./Projet";
 import './Projet.scss'
 
 export default function Projets() {
+    const { t } = useTranslation();
     return <>
         <a className="lien-section" id="projets"></a>
         <Section classe="projets">
-            <h1>Mes projets</h1>
+            <h1>{t('main.projets.titre')}</h1>
             <div>
                 <div className="liste-projets">
-                    <h2>Projets personnels</h2>
+                    <h2>{t('main.projets.personnels.titre')}</h2>
                     <Projet
-                        nomProjet={"Loric Apps"}
-                        anneeCreation={2025}
-                        description={`
-                            Projet pas encore terminé, il s'agit d'un projet qui a un objectif environnement de permettre de garder le plus longtemps possible les appareils.
-                            L'objectif est de prendre soin de la batterie en annonçant quand la batterie est chargée afin de réduire la consommation d'électricité et d'abîmer la batterie, mais également de vider régulièrement les fichiers caches ralentissant l'appareil.
-                            Il s'agit de mon tout premier projet pour lequel sont réalisés des applications pour Windows, Linux et Android avec les mêmes fonctionnalités.
-                        `}
+                        nomProjet={t('main.projets.personnels.2701.titre')}
+                        dateSortie={t('main.projets.personnels.2701.date_sortie')}
+                        description={t('main.projets.personnels.2701.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSource={""}
-                        listeTechnologies={["Python", "C", "Kotlin"]}
+                        listeTechnologies={["Python", "Kotlin"]}
                     />
                     <Projet
-                        nomProjet={"Portfolio (site actuel)"}
-                        anneeCreation={2025}
-                        description={`
-                            Il s'agit du site que vous visitez actuellement.
-                            La première version datant de 2024 (qui avait été réalisée en HTML, CSS et JavaScript) a été refaite (en ReactJS) pour ajouter plus de styles
-                            et faciliter sa modification pour l'ajout de nouveaux projets, de compétences, de technologies...
-                            Le portfolio est l'équivalent d'un CV et permet d'en savoir plus sur moi et mon parcours.
-                        `}
+                        nomProjet={t('main.projets.personnels.2501.titre')}
+                        dateSortie={t('main.projets.personnels.2501.date_sortie')}
+                        description={t('main.projets.personnels.2501.description')}
                         lienTelechargement={""}
                         lienCodeSource={"https://github.com/loricaudin/loric-audin-portfolio"}
                         listeImages={["portfolio-01", "portfolio-02"]}
                         listeTechnologies={["ReactJS", "SCSS"]}
                     />
                     <Projet
-                        nomProjet={"Loric Informatique"}
-                        anneeCreation={2024}
-                        description={`
-                            Il s'agit d'un des plus gros projets que j'ai réalisé.
-                            Ce site contient tout d'abord tous les mémentos des langages que j'ai appris (des mémentos provenant de documents Word, converti en XML, puis en HTML grâce à du code Python), mais aussi des astuces pour améliorer son PC et des aides pour résoudre des erreurs.
-                        `}
+                        nomProjet={t('main.projets.personnels.2401.titre')}
+                        dateSortie={t('main.projets.personnels.2401.date_sortie')}
+                        description={t('main.projets.personnels.2401.description')}
                         lienTelechargement={""}
                         lienSite={"https://loricaudin.github.io/loric-informatique/"}
                         lienCodeSource={"https://github.com/loricaudin/loric-informatique"}
@@ -51,13 +41,9 @@ export default function Projets() {
                         listeTechnologies={["HTML", "CSS", "JavaScript", "Python"]}
                     />
                     <Projet
-                        nomProjet={"Loric Révisions"}
-                        anneeCreation={2022}
-                        description={`
-                            Il s'agit d'un site web qui permet de réviser grâce à des fiches de révisions personnalisées.
-                            À l'aide du logiciel programmé en Python, les fiches de révisions sont entièrement personnalisable et permettent de nous interroger sur les notions que nous avons saisies sur la fiche de révisions.
-                            Il s'agit du premier projet qui est réalisé à la fois en Python et en web.
-                        `}
+                        nomProjet={t('main.projets.personnels.2201.titre')}
+                        dateSortie={t('main.projets.personnels.2201.date_sortie')}
+                        description={t('main.projets.personnels.2201.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSource={""}
@@ -66,16 +52,12 @@ export default function Projets() {
                     />
                 </div>
                 <div className="liste-projets">
-                    <h2>Projets académiques</h2>
+                    <h2>{t('main.projets.academiques.titre')}</h2>
                     <Projet
-                        nomProjet={"Ramses"}
-                        anneeCreation={2025}
+                        nomProjet={t('main.projets.academiques.2502.titre')}
+                        dateSortie={t('main.projets.academiques.2502.date_sortie')}
                         type={"Application web"}
-                        description={`
-                            Il s'agit du projet le plus difficile du BUT sur lequel il y aura eu le plus de développeurs en simultanée (19 en tout).
-                            L'objectif est de reprendre une ERP d'une autre classe centralisant l’ensemble des services administratifs du département informatique de l’IUT
-                            et d'y ajouter des fonctionnalités et de l'améliorer.
-                        `}
+                        description={t('main.projets.academiques.2502.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSourceFront={"https://github.com/loricaudin-projets-academiques/Ramses-Frontend"}
@@ -85,12 +67,10 @@ export default function Projets() {
                         listeTechnologies={["Angular", "Nest", "Prisma", "MySQL", "Docker"]}
                     />
                     <Projet
-                        nomProjet={"Codenames"}
-                        anneeCreation={2024}
+                        nomProjet={t('main.projets.academiques.2406.titre')}
+                        dateSortie={t('main.projets.academiques.2406.date_sortie')}
                         type={"Application web"}
-                        description={`
-                            Il s'agit de la reproduction du jeu de société Codenames dans le cadre du cours de qualité de développement.
-                        `}
+                        description={t('main.projets.academiques.2406.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSourceFront={"https://github.com/loricaudin-projets-academiques/Codenames-front-end"}
@@ -100,14 +80,10 @@ export default function Projets() {
                         listeTechnologies={["Angular", "FastAPI"]}
                     />
                     <Projet
-                        nomProjet={"PLATINE"}
-                        anneeCreation={2024}
+                        nomProjet={t('main.projets.academiques.2405.titre')}
+                        dateSortie={t('main.projets.academiques.2405.date_sortie')}
                         type={"Application web"}
-                        description={`
-                            Il s'agit du projet du BUT sur lequel il y aura eu le plus de développeurs en simultanée (19 en tout).
-                            L'objectif est de réaliser une ERP centralisant l’ensemble des services administratifs du département informatique de l’IUT
-                            (emplois du temps, notes, ressources humaines et académiques, stages et alternances…).
-                        `}
+                        description={t('main.projets.academiques.2405.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSourceFront={"https://github.com/loricaudin-projets-academiques/PLATINE-Front-end"}
@@ -117,12 +93,10 @@ export default function Projets() {
                         listeTechnologies={["React", "Tailwind CSS", "Next", "Express", "TypeScript", "Prisma", "PostgreSQL", "Docker"]}
                     />
                     <Projet
-                        nomProjet={"Pacman"}
-                        anneeCreation={2024}
+                        nomProjet={t('main.projets.academiques.2404.titre')}
+                        dateSortie={t('main.projets.academiques.2404.date_sortie')}
                         type={"Application Java"}
-                        description={`
-                            Il s'agit de la reproduction du célèbre jeu Pacman en Java dans le cadre du cours de qualité de développement en Java.
-                        `}
+                        description={t('main.projets.academiques.2404.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSource={"https://github.com/loricaudin-projets-academiques/Pacman"}
@@ -131,12 +105,10 @@ export default function Projets() {
                         listeTechnologies={["Java"]}
                     />
                     <Projet
-                        nomProjet={"GogoItinero"}
-                        anneeCreation={2024}
+                        nomProjet={t('main.projets.academiques.2403.titre')}
+                        dateSortie={t('main.projets.academiques.2403.date_sortie')}
                         type={"Application mobile"}
-                        description={`
-                            L'application consiste à trouver le chemin le plus rapide grâce à une API de Google pour aller d'un point à un autre en fonction de l'adresse de départ et d'arrivée.
-                        `}
+                        description={t('main.projets.academiques.2403.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSource={"https://github.com/loricaudin-projets-academiques/GogoItinero"}
@@ -145,12 +117,10 @@ export default function Projets() {
                         listeTechnologies={["Kotlin"]}
                     />
                     <Projet
-                        nomProjet={"Racylist"}
-                        anneeCreation={2024}
+                        nomProjet={t('main.projets.academiques.2402.titre')}
+                        dateSortie={t('main.projets.academiques.2402.date_sortie')}
                         type={"Site web"}
-                        description={`
-                            Ce projet consiste à réaliser une application web (à 4 personnes) de liste de courses dans le cadre du projet de Symfony.
-                        `}
+                        description={t('main.projets.academiques.2402.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSource={"https://github.com/loricaudin-projets-academiques/Racylist"}
@@ -159,12 +129,10 @@ export default function Projets() {
                         listeTechnologies={["Symfony", "HTML", "CSS", "MySQL"]}
                     />
                     <Projet
-                        nomProjet={"BRAP Education"}
-                        anneeCreation={2023}
+                        nomProjet={t('main.projets.academiques.2302.titre')}
+                        dateSortie={t('main.projets.academiques.2302.date_sortie')}
                         type={"Site web"}
-                        description={`
-                            Également réalisé à l'IUT, mais en groupe de 4, le projet avait pour objectif de permettre aux étudiants d'accéder facilement à leurs notes, emplois du temps, retards/absences, convocations et avertissements, et pour les enseignants d'effectuer l'appel pour leurs cours, saisir des notes, enregistrer des retards/absences et émettre des convocations.
-                        `}
+                        description={t('main.projets.academiques.2302.description')}
                         lienTelechargement={""}
                         lienSite={""}
                         lienCodeSource={"https://github.com/loricaudin-projets-academiques/BRAP-Education"}
@@ -173,29 +141,22 @@ export default function Projets() {
                         listeTechnologies={["HTML", "CSS", "JavaScript", "PHP", "MySQL"]}
                     />
                     <Projet
-                        nomProjet={"LS Santé"}
-                        anneeCreation={2023}
+                        nomProjet={t('main.projets.academiques.2301.titre')}
+                        dateSortie={t('main.projets.academiques.2301.date_sortie')}
                         type={"Application Java"}
-                        description={`
-                            Il s'agit du plus gros projet réalisé en Java.
-                            En 1 semestre, il fallait réaliser en binôme une application d'aide à la décision pour des centres de santé.
-                            L'objectif était de rejoindre un bâtiment en fonction de la distance, de la durée et de la fiabilité.
-                        `}
+                        description={t('main.projets.academiques.2301.description')}
                         lienTelechargement={""}
                         lienSite={""}
-                        lienCodeSource={""}
+                        lienCodeSource={"https://github.com/loricaudin-projets-academiques/LsSante"}
                         listeImages={["iut-ls-sante-01", "iut-ls-sante-02"]}
                         listeCompetences={["BUT C1", "BUT C2", "BUT C5"]}
                         listeTechnologies={["Java"]}
                     />
                     <Projet
-                        nomProjet={"Secret-R"}
-                        anneeCreation={2022}
+                        nomProjet={t('main.projets.academiques.2203.titre')}
+                        dateSortie={t('main.projets.academiques.2203.date_sortie')}
                         type={"Application console Windows"}
-                        description={`
-                            Secret-R est une application console réalisée en langage C en binôme dans le cadre de ma formation.
-                            L'objectif était de créer un annuaire et de pouvoir gérer des contacts sauvegardées dans un fichier CSV.
-                        `}
+                        description={t('main.projets.academiques.2203.description')}
                         lienTelechargement={"/projets/Secret-R.exe"}
                         lienSite={""}
                         lienCodeSource={"https://github.com/loricaudin-projets-academiques/Secret-R"}
@@ -204,13 +165,10 @@ export default function Projets() {
                         listeTechnologies={["C"]}
                     />
                     <Projet
-                        nomProjet={"Yourfood"}
-                        anneeCreation={2022}
+                        nomProjet={t('main.projets.academiques.2202.titre')}
+                        dateSortie={t('main.projets.academiques.2202.date_sortie')}
                         type={"Site web"}
-                        description={`
-                            Il s'agissait d'un projet réalisé à l'IUT en binôme qui avait pour objectif de créer un site vitrine de commande de Kebab.
-                            Nous avons eu pour seule contrainte de n'utiliser que le HTML et le CSS.
-                        `}
+                        description={t('main.projets.academiques.2202.description')}
                         lienTelechargement={""}
                         lienSite={"http://p2200950.pages.univ-lyon1.fr/yourfood/"}
                         lienCodeSource={"https://github.com/loricaudin-projets-academiques/YourFood"}
@@ -220,19 +178,12 @@ export default function Projets() {
                     />
                 </div>
                 <div className="liste-projets">
-                    <h2>Projets professionnels</h2>
+                   <h2>{t('main.projets.professionnels.titre')}</h2>
                     <Projet
-                        nomProjet={"Applications de supervision de lignes de production"}
-                        anneeCreation={"2024-2025"}
+                        nomProjet={t('main.projets.professionnels.2503.titre')}
+                        dateSortie={t('main.projets.professionnels.2503.date_sortie')}
                         type={"Application Windows"}
-                        description={`
-                            Durant mon stage et mon alternance dans l'entreprise KPI Technologie,
-                            j'ai réalisé plusieurs applications de supervision pour différents
-                            clients industriels. Ces applications communiquent avec des automates
-                            permettant le pilotage et le suivi de la ligne de production.
-                            J'ai pu réaliser au total 12 projets pour un total de 5 clients
-                            industriels.
-                        `}
+                        description={t('main.projets.professionnels.2503.description')}
                         /* listeImages={["kpi-projets-01", "kpi-projets-02"]} */
                         listeCompetences={["BUT C1", "BUT C2", "BUT C3", "BUT C4", "BUT C5", "BUT C6"]}
                         listeTechnologies={["WinCC", "VBS", "VB6", "VBA", "C", "C++", "AVEVA Plant Scada", "Cicode", "JavaScript"]}

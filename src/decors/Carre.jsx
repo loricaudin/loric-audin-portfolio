@@ -1,6 +1,7 @@
-import "../App.scss"
+import { memo } from "react";
+import "../App.scss";
 
-export default function Carre({ taille, x, y, couleur }) {
+function Carre({ taille, x, y, couleur }) {
     const styleCarre = {
         position: "absolute",
         left: x,
@@ -10,14 +11,16 @@ export default function Carre({ taille, x, y, couleur }) {
         borderRadius: "15%",
         boxShadow: "16px 16px 30px rgba(0, 0, 0, 0.5), -8px -8px 20px rgba(0, 0, 0, 0.1)",
         zIndex: -1,
-        transform: "scale(1)"
-    }
+        background: couleur
+            ? couleur
+            : "linear-gradient(to bottom, var(--couleur-principale), var(--couleur-secondaire))",
+    };
 
-    if (!couleur) {
-        styleCarre.backgroundImage = "linear-gradient(to bottom, var(--couleur-principale), var(--couleur-secondaire))"
-    } else {
-        styleCarre.backgroundColor = couleur
-    }
-    return <span className={"carre"}><span style={styleCarre}></span>
-    </span>
+    return (
+        <span className="carre">
+            <span style={styleCarre} />
+        </span>
+    );
 }
+
+export default memo(Carre);

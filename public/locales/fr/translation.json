@@ -24,10 +24,6 @@
     }
   },
 
-  "chargement": {
-    "texte": "Le plus beau portfolio est en cours de chargement..."
-  },
-
   "main": {
     "titre": "Bienvenue sur mon portfolio !",
     "sous_titre": "C'est ici que tout commence !",
@@ -35,7 +31,7 @@
 
     "presentation": {
         "titre": "Qui suis-je ?",
-        "description": "Je m’appelle Loric Audin, j'ai {age} ans et je suis passionné d’informatique depuis tout jeune. Ce que j’aime tant dans l’informatique, c’est la programmation. Depuis le collège, j’adorais faire des petits programmes. J’ai commencé par faire du Scratch, et ma grande curiosité m’a permis d’acquérir des nouveaux langages de programmation et de découvrir davantage de fonctionnalités. J’adore créer des sites web et des applications, que ce soit sur PC ou mobile, peu importe la technologie utilisée."
+        "description": "Je m'appelle Loric Audin, j'ai {age} ans et je suis passionné d'informatique depuis tout jeune. Ce que j'aime tant dans l'informatique, c'est la programmation. Depuis le collège, j'adorais faire des petits programmes. J'ai commencé par faire du Scratch, et ma grande curiosité m'a permis d'acquérir des nouveaux langages de programmation et de découvrir davantage de fonctionnalités. J'adore créer des sites web et des applications, que ce soit sur PC ou mobile, peu importe la technologie utilisée."
     },
     "parcours": {
         "titre": "Mon parcours",
@@ -44,18 +40,24 @@
             "1": {
                 "titre": "Lycée Édouard Branly",
                 "sous_titre": "Lycée Générale",
+                "date_debut": "2019",
+                "date_fin": "2022",
                 "description": "Spécialités Mathématiques, Numérique et Sciences Informatiques et Physique-Chimie",
                 "emplacement": "Lyon 5ème arrondissement"
             },
             "2": {
                 "titre": "IUT Lyon 1",
                 "sous_titre": "BUT Informatique",
+                "date_debut": "2022",
+                "date_fin": "2025",
                 "description": "Parcours RA (Réalisation d'Applications)",
                 "emplacement": "Lyon Villeurbanne"
             },
             "3": {
                 "titre": "CESI Lyon",
                 "sous_titre": "École d'ingénieur",
+                "date_debut": "2025",
+                "date_fin": "2028",
                 "description": "",
                 "emplacement": "Lyon Villeurbanne"
             }
@@ -65,33 +67,209 @@
             "1": {
                 "titre": "KPI Technologie",
                 "sous_titre": "Stage de 12 semaines + Alternance d'1 an",
+                "date_debut": "2024",
+                "date_fin": "2025",
                 "description": "Développement de projets informatiques pour des sociétés industrielles",
                 "emplacement": "Lyon 9ème arrondissement"
             },
             "2": {
                 "titre": "Hoortrade",
                 "sous_titre": "Alternance de 3 ans",
+                "date_debut": "2025",
+                "date_fin": "2028",
                 "description": "Développeur Full Stack - Orientation Backend",
                 "emplacement": "Lyon 7ème arrondissement"
             }
         }
     },
     "competences": {
-        "titre": ""
+        "titre": "Mes compétences",
+        "techniques": {
+            "titre": "Compétences techniques",
+            "101": {
+                "titre": "Concevoir une application",
+                "description": "Cette compétence est la première phase de réalisation d'une application. Elle consiste à réaliser des maquettes (ou des prototypes), à faire des choix sur les technologies et à définir l'architecture logicielle."
+            },
+            "102": {
+                "titre": "Implémenter une application",
+                "description": "L'implémentation d'une application consiste à faire du développement, c'est-à-dire à écrire du code front-end et back-end, intégrer des fonctionnalités, mettre en place des API et gérer des bases de données. Elle suit la phase de conception et consiste à faire la version fonctionnelle des maquettes avec l'utilisation des technologies définies."
+            },
+            "103": {
+                "titre": "Maintenir une application",
+                "description": "Cette compétence consiste à améliorer une application en ajoutant des fonctionnalités supplémentaires et en corrigeant des bugs et des failles de sécurité."
+            },
+            "104": {
+                "titre": "Optimiser du code",
+                "description": "L'optimisation concerne autant la simplification du code afin de pouvoir être repris facilement par une autre personne que l'utilisation des ressources afin d'avoir un temps d'exécution acceptable et une faible consommation énergétique. Ça peut être aussi de l'optimisation d'un code déjà existant pour améliorer la qualité du code."
+            },
+            "105": {
+                "titre": "Savoir comprendre et développer du code backend",
+                "description": "Cette compétence consiste à connaître et maîtriser la programmation backend avec une technologie au choix. Cela concerne la gestion des API REST, la gestion des bases de données, de la sécurité des accès et le développement de la logique de l'application."
+            },
+            "106": {
+                "titre": "Savoir comprendre et développer du code frontend",
+                "description": "Même si le métier est orienté back, cette compétence est importante car il faut toucher au front pour faire des appels API au back. On peut être aussi amené à toucher à l'interface utilisateur, et au rechargement automatique des données."
+            },
+            "107": {
+                "titre": "Réaliser des tests unitaires",
+                "description": "Cette compétence consiste à s'assurer que le code est fonctionnel pour réduire le risque de bugs de fonctionnalités."
+            },
+            "151": {
+                "titre": "Administrer un système informatique",
+                "description": "Cette compétence consiste à installer, configurer, mettre à disposition, maintenir en conditions opérationnelles des infrastructures, des services et des réseaux et optimiser le système informatique d'une organisation. C'est également un domaine qui m'intéressait davantage et que j'ai voulu également développer."
+            },
+            "161": {
+                "titre": "Administrer des bases de données",
+                "description": "Cette compétence consiste à concevoir, gérer, administrer et exploiter les données de l’entreprise. Je maîtrise plusieurs types de bases de données comme les bases de données relationnels avec SQL, et les bases de données non relationnels comme MongoDB, Neo4J."
+            }
+        },
+        "transversales": {
+            "titre": "Compétences transversales",
+            "201": {
+                "titre": "Travailler en autonomie et en équipe",
+                "description": "J'ai été amené souvent à travailler en équipe, et même durant mes formations sur des projets d'une vingtaine de personnes, et cela m'a permis de montrer qu'il est important de savoir communiquer et être à l'écoute."
+            },
+            "202": {
+                "titre": "Savoir prendre des décisions",
+                "description": "Quand il s'agit de devoir faire des choix, je peux prendre des décisions en fonction des arguments évoqués par moi ou des collègues, de l'existant ou des recommandations sur internet."
+            },
+            "211": {
+                "titre": "Avoir un esprit logique et critique",
+                "description": "Cette compétence est essentielle pour résoudre des problèmes complexes de réalisation d'une fonctionnalité. C'est une compétence que j'ai beaucoup développée et que je continue encore à développer grâce à des énigmes de logiques que j'adore résoudre. Si les problèmes sont trop compliqués, alors je prend le temps de le poser sur une feuille afin de mieux le résoudre."
+            },
+            "212": {
+                "titre": "Être curieux",
+                "description": "J'aime bien approfondir ses connaissances et de faire de la veille informatique car il s'agit d'un domaine en constante évolution. Je suis très curieux et je veux toujours chercher à en faire plus et à en apprendre davantage. J'ai appris une vingtaine de technologies de programmation différentes que j'aurai pu tester et mettre en pratique, et approfondi 3 parmi ceux découverts."
+            },
+            "291": {
+                "titre": "Analyser les besoins",
+                "description": "Cette compétence consiste à recueillir les besoins du client, de la société pour une solution informatique adaptée aux besoins. Cela nécessite de savoir rédiger et interpréter des cahiers des charges, de prendre des notes durant des réunions et de poser des questions pour se rapprocher au plus du besoin."
+            },
+            "292": {
+                "titre": "Conduire un projet",
+                "description": "Cette compétence est consiste à satisfaire les besoins du client, organiser et piloter un projet avec des méthodes classiques ou agiles."
+            }
+        }
     },
     "technologies": {
-        "titre": ""
+        "titre": "Mes technologies",
+        "langages_programmation": {
+            "applications": {
+                "titre": "Les langages de programmation d'applications"
+            },
+            "web": {
+                "titre": "Les langages de programmation web"
+            }
+        },
+        "bdd": {
+            "titre": "Bases de données"
+        },
+        "autres": {
+            "titre": "Autres technologies"
+        }
     },
     "projets": {
-        "titre": ""
+        "titre": "Mes projets",
+        "personnels": {
+            "titre": "Projets personnels",
+            "2201": {
+                "titre": "Loric Révisions",
+                "date_sortie": "2022",
+                "description": "Il s'agit d'un site web qui permet de réviser grâce à des fiches de révisions personnalisées. >À l'aide du logiciel programmé en Python, les fiches de révisions sont entièrement personnalisable et permettent de nous interroger sur les notions que nous avons saisies sur la fiche de révisions. >Il s'agit du premier projet qui est réalisé à la fois en Python et en web."
+            },
+            "2401": {
+                "titre": "Loric Informatique",
+                "date_sortie": "2024",
+                "description": "Il s'agit d'un des plus gros projets que j'ai réalisé. Ce site contient tout d'abord tous les mémentos des langages que j'ai appris (des mémentos provenant de documents Word, converti en XML, puis en HTML grâce à du code Python), mais aussi des astuces pour améliorer son PC et des aides pour résoudre des erreurs."
+            },
+            "2501": {
+                "titre": "Portfolio (site actuel)",
+                "date_sortie": "2025",
+                "description": "Il s'agit du site que vous visitez actuellement. La première version datant de 2024 (qui avait été réalisée en HTML, CSS et JavaScript) a été refaite (en ReactJS) pour ajouter plus de styles et faciliter sa modification pour l'ajout de nouveaux projets, de compétences, de technologies... Le portfolio est l'équivalent d'un CV et permet d'en savoir plus sur moi et mon parcours."
+            },
+            "2701": {
+                "titre": "Loric Apps",
+                "date_sortie": "2027 (bientôt disponible)",
+                "description": "Projet pas encore terminé, il s'agit d'un projet qui a un objectif environnement de permettre de garder le plus longtemps possible les appareils. L'objectif est de prendre soin de la batterie en annonçant quand la batterie est chargée afin de réduire la consommation d'électricité et d'abîmer la batterie, mais également de vider régulièrement les fichiers caches ralentissant l'appareil. Il s'agit de mon tout premier projet pour lequel sont réalisés des applications pour Windows, Linux et Android avec les mêmes fonctionnalités."
+            }
+        },
+        "academiques": {
+            "titre": "Projets académiques",
+            "2202": {
+                "titre": "Your Food",
+                "date_sortie": "2022",
+                "description": "Il s'agissait d'un projet réalisé à l'IUT en binôme qui avait pour objectif de créer un site vitrine de commande de Kebab. Nous avons eu pour seule contrainte de n'utiliser que le HTML et le CSS."
+            },
+            "2203": {
+                "titre": "Secret-R",
+                "date_sortie": "2022",
+                "description": "Secret-R est une application console réalisée en langage C en binôme dans le cadre de ma formation. L'objectif était de créer un annuaire et de pouvoir gérer des contacts sauvegardées dans un fichier CSV."
+            },
+            "2301": {
+                "titre": "LS Santé",
+                "date_sortie": "2023",
+                "description": "Il s'agit du plus gros projet réalisé en Java. En 1 semestre, il fallait réaliser en binôme une application d'aide à la décision pour des centres de santé. L'objectif était de rejoindre un bâtiment en fonction de la distance, de la durée et de la fiabilité."
+            },
+            "2302": {
+                "titre": "BRAP Education",
+                "date_sortie": "2023",
+                "description": "Également réalisé à l'IUT, mais en groupe de 4, le projet avait pour objectif de permettre aux étudiants d'accéder facilement à leurs notes, emplois du temps, retards/absences, convocations et avertissements, et pour les enseignants d'effectuer l'appel pour leurs cours, saisir des notes, enregistrer des retards/absences et émettre des convocations."
+            },
+            "2402": {
+                "titre": "Racylist",
+                "date_sortie": "2024",
+                "description": "Ce projet consiste à réaliser une application web (à 4 personnes) de liste de courses dans le cadre du projet de Symfony."
+            },
+            "2403": {
+                "titre": "GogoItinero",
+                "date_sortie": "2024",
+                "description": "L'application consiste à trouver le chemin le plus rapide grâce à une API de Google pour aller d'un point à un autre en fonction de l'adresse de départ et d'arrivée."
+            },
+            "2404": {
+                "titre": "Pacman",
+                "date_sortie": "2024",
+                "description": "Il s'agit de la reproduction du célèbre jeu Pacman en Java dans le cadre du cours de qualité de développement en Java."
+            },
+            "2405": {
+                "titre": "PLATINE",
+                "date_sortie": "2024",
+                "description": "Il s'agit du projet du BUT sur lequel il y aura eu le plus de développeurs en simultanée (19 en tout). L'objectif est de réaliser une ERP centralisant l’ensemble des services administratifs du département informatique de l’IUT (emplois du temps, notes, ressources humaines et académiques, stages et alternances…)."
+            },
+            "2406": {
+                "titre": "Codenames",
+                "date_sortie": "2024",
+                "description": "Il s'agit de la reproduction du jeu de société Codenames dans le cadre du cours de qualité de développement."
+            },
+            "2502": {
+                "titre": "Ramses",
+                "date_sortie": "2025",
+                "description": "Il s'agit du projet le plus difficile du BUT sur lequel il y aura eu le plus de développeurs en simultanée (19 en tout). L'objectif est de reprendre une ERP d'une autre classe centralisant l’ensemble des services administratifs du département informatique de l’IUT et d'y ajouter des fonctionnalités et de l'améliorer."
+            },
+            "2601": {
+                "titre": "",
+                "date_sortie": "",
+                "description": ""
+            }
+        },
+        "professionnels": {
+            "titre": "Projets professionnels",
+            "2503": {
+                "titre": "Applications de supervision de lignes de production",
+                "date_sortie": "2024-2025",
+                "description": "Durant mon stage et mon alternance dans l'entreprise KPI Technologie, j'ai réalisé plusieurs applications de supervision pour différents clients industriels. Ces applications communiquent avec des automates permettant le pilotage et le suivi de la ligne de production. J'ai pu réaliser au total 12 projets pour un total de 5 clients industriels."
+            }
+        }
     },
     "contact": {
-        "titre": ""
+        "titre": "Vous voulez me contactez ?",
+        "sous_titre": "Toutes mes infos se trouvent ici :",
+        "mail": "Adresse mail : ",
+        "linkedin": "Compte LinkedIn : "
     }
   },
 
 
   "footer": {
-    "content": "©2024-2026 Loric Audin : Portfolio"
+    "content": "©2024-{annee} Loric Audin : Portfolio"
   }
 }

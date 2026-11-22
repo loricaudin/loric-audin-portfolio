@@ -15,8 +15,8 @@ export default function Parcours() {
                     <ElementParcours
                         titre={t('main.parcours.academique.3.titre')}
                         sousTitre={t('main.parcours.academique.3.sous_titre')}
-                        dateDebut="2025"
-                        dateFin="2028"
+                        dateDebut={t('main.parcours.academique.3.date_debut')}
+                        dateFin={t('main.parcours.academique.3.date_fin')}
                         description={t('main.parcours.academique.3.description')}
                         emplacement={t('main.parcours.academique.3.emplacement')}
                         imageSrc="cesi"
@@ -25,8 +25,8 @@ export default function Parcours() {
                     <ElementParcours
                         titre={t('main.parcours.academique.2.titre')}
                         sousTitre={t('main.parcours.academique.2.sous_titre')}
-                        dateDebut="2022"
-                        dateFin="2025"
+                        dateDebut={t('main.parcours.academique.2.date_debut')}
+                        dateFin={t('main.parcours.academique.2.date_fin')}
                         description={t('main.parcours.academique.2.description')}
                         emplacement={t('main.parcours.academique.2.emplacement')}
                         imageSrc="iut_lyon1"
@@ -35,8 +35,8 @@ export default function Parcours() {
                     <ElementParcours
                         titre={t('main.parcours.academique.1.titre')}
                         sousTitre={t('main.parcours.academique.1.sous_titre')}
-                        dateDebut="2019"
-                        dateFin="2022"
+                        dateDebut={t('main.parcours.academique.1.date_debut')}
+                        dateFin={t('main.parcours.academique.1.date_fin')}
                         description={t('main.parcours.academique.1.description')}
                         emplacement={t('main.parcours.academique.1.emplacement')}
                         imageSrc="lycee_branly"
@@ -48,8 +48,8 @@ export default function Parcours() {
                     <ElementParcours
                         titre={t('main.parcours.professionnel.2.titre')}
                         sousTitre={t('main.parcours.professionnel.2.sous_titre')}
-                        dateDebut="2025"
-                        dateFin="2028"
+                        dateDebut={t('main.parcours.professionnel.2.date_debut')}
+                        dateFin={t('main.parcours.professionnel.2.date_fin')}
                         description={t('main.parcours.professionnel.2.description')}
                         emplacement={t('main.parcours.professionnel.2.emplacement')}
                         imageSrc="hoortrade"
@@ -58,8 +58,8 @@ export default function Parcours() {
                     <ElementParcours
                         titre={t('main.parcours.professionnel.1.titre')}
                         sousTitre={t('main.parcours.professionnel.1.sous_titre')}
-                        dateDebut="2024"
-                        dateFin="2025"
+                        dateDebut={t('main.parcours.professionnel.1.date_debut')}
+                        dateFin={t('main.parcours.professionnel.1.date_fin')}
                         description={t('main.parcours.professionnel.1.description')}
                         emplacement={t('main.parcours.professionnel.1.emplacement')}
                         imageSrc="kpi_technologie"
