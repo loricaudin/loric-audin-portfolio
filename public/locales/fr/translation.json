@@ -261,9 +261,14 @@
         "professionnels": {
             "titre": "Projets professionnels",
             "2503": {
-                "titre": "Applications de supervision de lignes de production",
+                "titre": "Développement d'applications de supervision de lignes de production (KPI Technologie)",
                 "date_sortie": "2024-2025",
                 "description": "Durant mon stage et mon alternance dans l'entreprise KPI Technologie, j'ai réalisé plusieurs applications de supervision pour différents clients industriels. Ces applications communiquent avec des automates permettant le pilotage et le suivi de la ligne de production. J'ai pu réaliser au total 12 projets pour un total de 5 clients industriels."
+            },
+            "2602": {
+                "titre": "Développement des applications internes de e-commerce (Hoortrade)",
+                "date_sortie": "2025-aujourd'hui",
+                "description": "Durant mon alternance dans l'entreprise Hoortrade, j'ai participé au développement de plusieurs applications web interne, dont le backoffice, l'ERP de gestion des flux de produits marketplaces et le CRM. Depuis septembre 2026, je développe plus rapidement grâce à l'IA intégré dans les différents projets."
             }
         }
     },

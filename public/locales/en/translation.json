@@ -259,9 +259,14 @@
       "professionnels": {
         "titre": "Professional projects",
         "2503": {
-          "titre": "Production line monitoring applications",
+          "titre": "Development of production line monitoring applications (KPI Technologie)",
           "date_sortie": "2024-2025",
           "description": "During my internship and work-study program at KPI Technologie, I developed several monitoring applications for different industrial clients. These applications communicate with programmable logic controllers to control and monitor production lines. I completed a total of 12 projects for 5 industrial clients."
+        },
+        "2602": {
+            "titre": "Development of internal e-commerce applications (Hoortrade)",
+            "date_sortie": "2025-aujourd'hui",
+            "description": "During my work-study program at Hoortrade, I participated in the development of several internal web applications, including a back-office system, an ERP for managing product flows across marketplaces, and a CRM. Since September 2026, I have been able to develop more rapidly, thanks to AI integrated into these various projects."
         }
       }
     },

@@ -180,6 +180,14 @@ export default function Projets() {
                 <div className="liste-projets">
                    <h2>{t('main.projets.professionnels.titre')}</h2>
                     <Projet
+                        nomProjet={t('main.projets.professionnels.2602.titre')}
+                        dateSortie={t('main.projets.professionnels.2602.date_sortie')}
+                        type={"Applications web"}
+                        description={t('main.projets.professionnels.2602.description')}
+                        /* listeImages={["kpi-projets-01", "kpi-projets-02"]} */
+                        listeTechnologies={["Django", "ReactJS", "ExpressJS", "Docker", "Claude Code"]}
+                    />
+                    <Projet
                         nomProjet={t('main.projets.professionnels.2503.titre')}
                         dateSortie={t('main.projets.professionnels.2503.date_sortie')}
                         type={"Application Windows"}
