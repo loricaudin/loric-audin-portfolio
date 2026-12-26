@@ -1,7 +1,9 @@
 import { useState, useRef, useEffect } from 'react';
 import './Projet.scss';
+import { useTranslation } from 'react-i18next';
 
 export default function Projet({ nomProjet, icone, dateSortie, type, description, lienTelechargement, lienSite, lienCodeSource, lienCodeSourceFront, lienCodeSourceBack, listeImages, listeCompetences, listeTechnologies }) {
+    const { t } = useTranslation();
     const [indexDiaporama, setIndexDiaporama] = useState(0);
     const [imageEnCoursDeChangement, setImageEnCoursDeChangement] = useState(false);
     const diaporamaRef = useRef(null);
@@ -71,9 +73,9 @@ export default function Projet({ nomProjet, icone, dateSortie, type, description
             <div className="projet">
                 <div>
                     <h1>{nomProjet}</h1>
-                    <h2>Année de création : {dateSortie}</h2>
+                    <h2>{t('main.projets.texte_date_creation')} {dateSortie}</h2>
                     {(listeTechnologies) && (
-                        <h3>Technologies :
+                        <h3>{t('main.projets.texte_technologies')} 
                         {
                             listeTechnologies.map((technologie, index) => (
                                 <span key={index} className="technologie-utilisee">{technologie}</span>
@@ -90,11 +92,11 @@ export default function Projet({ nomProjet, icone, dateSortie, type, description
                         }
                     </h3>)} */}
                     <div className="projet-action">
-                        {lienTelechargement && <a href={lienTelechargement} target="_blank"><button>Télécharger l'application</button></a>}
-                        {lienSite && <a href={lienSite} target="_blank"><button>Visiter le site</button></a>}
-                        {lienCodeSource && <a href={lienCodeSource} target="_blank"><button>Voir le code source</button></a>}
-                        {lienCodeSourceFront && <a href={lienCodeSourceFront} target="_blank"><button>Voir le code source Frontend</button></a>}
-                        {lienCodeSourceBack && <a href={lienCodeSourceBack} target="_blank"><button>Voir le code source Backend</button></a>}
+                        {lienTelechargement && <a href={lienTelechargement} target="_blank"><button>{t('main.projets.texte_bouton_telecharger')}</button></a>}
+                        {lienSite && <a href={lienSite} target="_blank"><button>{t('main.projets.texte_bouton_visiter_le_site')}</button></a>}
+                        {lienCodeSource && <a href={lienCodeSource} target="_blank"><button>{t('main.projets.texte_bouton_code_source')}</button></a>}
+                        {lienCodeSourceFront && <a href={lienCodeSourceFront} target="_blank"><button>{t('main.projets.texte_bouton_code_source_front')}</button></a>}
+                        {lienCodeSourceBack && <a href={lienCodeSourceBack} target="_blank"><button>{t('main.projets.texte_bouton_code_source_back')}</button></a>}
                     </div>
                 </div>
 

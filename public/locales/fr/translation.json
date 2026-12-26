@@ -170,6 +170,13 @@
     },
     "projets": {
         "titre": "Mes projets",
+        "texte_date_creation": "Année de création :",
+        "texte_technologies": "Technologies :",
+        "texte_bouton_telecharger": "Télécharger l'application",
+        "texte_bouton_visiter_le_site": "Visiter le site",
+        "texte_bouton_code_source": "Voir le code source",
+        "texte_bouton_code_source_back": "Voir le code source Backend",
+        "texte_bouton_code_source_front": "Voir le code source Frontend",
         "personnels": {
             "titre": "Projets personnels",
             "2201": {

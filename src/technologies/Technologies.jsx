@@ -58,7 +58,7 @@ export default function Technologies() {
                         />
                         <Technologie
                             nom={"Android Java/Kotlin (Copyright Google)"}
-                            texte={"Android Java et Kotlin"}
+                            texte={"Android Java + Kotlin"}
                             type={"mobile"}
                             maitrise={70}
                             couleur={"rgb(61, 220, 132)"}

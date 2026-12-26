@@ -1,5 +1,278 @@
 {
   "header": {
-    "presentation": "Presentation"
+    "presentation": "About me",
+    "parcours": "Background",
+    "competences": "Skills",
+    "technologies": "Technologies",
+    "projets": "Projects",
+    "contact": "Contact",
+    "parametres": {
+      "titre": "Website settings",
+      "langue": {
+        "titre": "Language:"
+      },
+      "mode_affichage": {
+        "titre": "Display mode:",
+        "valeur_active": "Enable dark mode",
+        "valeur_inactive": "Disable dark mode"
+      },
+      "animations": {
+        "titre": "Intensive animations:",
+        "valeur_active": "Enable animations",
+        "valeur_inactive": "Disable animations"
+      }
+    }
+  },
+  "main": {
+    "titre": "Welcome to my portfolio!",
+    "sous_titre": "This is where it all begins!",
+    "bouton_go": "Let's go",
+    "presentation": {
+      "titre": "Who am I?",
+      "description": "My name is Loric Audin, I'm {age} years old, and I've been passionate about computing since I was young. What I love most about computing is programming. Ever since middle school, I've enjoyed writing small programs. I started with Scratch, and my curiosity led me to learn new programming languages and explore more features. I love creating websites and applications, whether for desktop or mobile, regardless of the technology used."
+    },
+    "parcours": {
+      "titre": "My background",
+      "academique": {
+        "titre": "Education",
+        "1": {
+          "titre": "Edouard Branly high school",
+          "sous_titre": "French secondary school diploma",
+          "date_debut": "2019",
+          "date_fin": "2022",
+          "description": "Specialties: Mathematics, physics and chemistry and computing sciences",
+          "emplacement": "Lyon, 5th arrondissement"
+        },
+        "2": {
+          "titre": "IUT Lyon 1",
+          "sous_titre": "BUT Information Technology",
+          "date_debut": "2022",
+          "date_fin": "2025",
+          "description": "Path: Application Development",
+          "emplacement": "Lyon Villeurbanne"
+        },
+        "3": {
+          "titre": "CESI Graduate School of Engineering Lyon",
+          "sous_titre": "Engineering school",
+          "date_debut": "2025",
+          "date_fin": "2028",
+          "description": "",
+          "emplacement": "Lyon Villeurbanne"
+        }
+      },
+      "professionnel": {
+        "titre": "Professional experience",
+        "1": {
+          "titre": "KPI Technologie",
+          "sous_titre": "12-week internship + 1-year alternation",
+          "date_debut": "2024",
+          "date_fin": "2025",
+          "description": "Development of software projects for industrial companies",
+          "emplacement": "Lyon, 9th arrondissement"
+        },
+        "2": {
+          "titre": "Hoortrade",
+          "sous_titre": "3-year alternation",
+          "date_debut": "2025",
+          "date_fin": "2028",
+          "description": "Full-stack developer, backend-focused",
+          "emplacement": "Lyon, 7th arrondissement"
+        }
+      }
+    },
+    "competences": {
+      "titre": "My skills",
+      "techniques": {
+        "titre": "Technical skills",
+        "101": {
+          "titre": "Design an application",
+          "description": "This skill covers the first stage of building an application: creating mockups or prototypes, selecting technologies, and defining the software architecture."
+        },
+        "102": {
+          "titre": "Implement an application",
+          "description": "Implementing an application involves development: writing frontend and backend code, integrating features, setting up APIs, and managing databases. It follows the design phase and turns mockups into a working application using the chosen technologies."
+        },
+        "103": {
+          "titre": "Maintain an application",
+          "description": "This skill involves improving an application by adding features and fixing bugs and security vulnerabilities."
+        },
+        "104": {
+          "titre": "Optimize code",
+          "description": "Optimization involves both simplifying code so that others can easily maintain it and making efficient use of resources to achieve acceptable execution times and low energy consumption. It can also mean improving existing code to increase its quality."
+        },
+        "105": {
+          "titre": "Understand and develop backend code",
+          "description": "This skill involves understanding and mastering backend programming with a chosen technology. It includes managing REST APIs, databases, access security, and application business logic."
+        },
+        "106": {
+          "titre": "Understand and develop frontend code",
+          "description": "Even in a backend-focused role, this skill is important because frontend code is needed to call backend APIs. It may also involve working on the user interface and automatically refreshing data."
+        },
+        "107": {
+          "titre": "Write unit tests",
+          "description": "This skill involves checking that code works correctly to reduce the risk of functional bugs."
+        },
+        "151": {
+          "titre": "Administer IT systems",
+          "description": "This skill involves installing, configuring, deploying, and keeping infrastructure, services, and networks operational, as well as optimizing an organization’s IT systems. It is also an area that particularly interests me and that I wanted to develop further."
+        },
+        "161": {
+          "titre": "Administer databases",
+          "description": "This skill involves designing, managing, administering, and using company data. I work with several types of databases, including relational SQL databases and non-relational databases such as MongoDB and Neo4j."
+        }
+      },
+      "transversales": {
+        "titre": "Soft skills",
+        "201": {
+          "titre": "Work independently and in a team",
+          "description": "I have often worked in teams, including on projects involving around twenty people during my studies. These experiences taught me the importance of communicating clearly and listening to others."
+        },
+        "202": {
+          "titre": "Make decisions",
+          "description": "When choices need to be made, I can make decisions based on arguments put forward by colleagues or myself, existing solutions, and recommendations found online."
+        },
+        "211": {
+          "titre": "Think logically and critically",
+          "description": "This skill is essential for solving complex problems when implementing features. I have developed it considerably and continue to strengthen it through logic puzzles, which I love solving. When a problem is particularly difficult, I take the time to work it out on paper."
+        },
+        "212": {
+          "titre": "Be curious",
+          "description": "I enjoy expanding my knowledge and keeping up with technology because the field is constantly evolving. I am very curious and always want to explore further and learn more. I have learned, tested, and put into practice around twenty different programming technologies, and studied three of them in greater depth."
+        },
+        "291": {
+          "titre": "Analyze requirements",
+          "description": "This skill involves gathering client or business requirements to develop a suitable IT solution. It requires writing and interpreting specifications, taking notes during meetings, and asking questions to understand the needs as accurately as possible."
+        },
+        "292": {
+          "titre": "Manage a project",
+          "description": "This skill involves meeting client needs and organizing and managing a project using traditional or agile methods."
+        }
+      }
+    },
+    "technologies": {
+      "titre": "My technologies",
+      "langages_programmation": {
+        "applications": {
+          "titre": "Application programming languages"
+        },
+        "web": {
+          "titre": "Web programming languages"
+        }
+      },
+      "bdd": {
+        "titre": "Databases"
+      },
+      "autres": {
+        "titre": "Other technologies"
+      }
+    },
+    "projets": {
+      "titre": "My projects",
+      "texte_date_creation": "Year of creation:",
+      "texte_technologies": "Technologies:",
+      "texte_bouton_telecharger": "Download the app",
+      "texte_bouton_visiter_le_site": "Visit the website",
+      "texte_bouton_code_source": "View source code",
+      "texte_bouton_code_source_back": "View backend source code",
+      "texte_bouton_code_source_front": "View frontend source code",
+      "personnels": {
+        "titre": "Personal projects",
+        "2201": {
+          "titre": "Loric Révisions",
+          "date_sortie": "2022",
+          "description": "This website helps users study with personalized revision sheets. >Using software written in Python, the revision sheets can be fully customized and used to quiz users on the concepts they have entered. >This was my first project combining Python and web development."
+        },
+        "2401": {
+          "titre": "Loric Informatique",
+          "date_sortie": "2024",
+          "description": "This is one of my largest projects. The website contains reference guides for all the programming languages I have learned (originally Word documents converted to XML and then to HTML using Python), as well as tips for improving PC performance and guides for troubleshooting errors."
+        },
+        "2501": {
+          "titre": "Portfolio (current website)",
+          "date_sortie": "2025",
+          "description": "This is the website you are currently visiting. The first version, built in 2024 with HTML, CSS, and JavaScript, was rebuilt in ReactJS to improve its design and make it easier to add projects, skills, technologies, and more. This portfolio serves as an online résumé and lets you learn more about me and my background."
+        },
+        "2701": {
+          "titre": "Loric Apps",
+          "date_sortie": "2027 (coming soon)",
+          "description": "This ongoing project has an environmental goal: helping devices last as long as possible. It aims to protect battery health by notifying users when charging is complete, helping reduce electricity consumption and battery wear, and regularly clearing cache files that slow devices down. It is my first project to offer applications for Windows, Linux, and Android with the same features."
+        }
+      },
+      "academiques": {
+        "titre": "Academic projects",
+        "2202": {
+          "titre": "Your Food",
+          "date_sortie": "2022",
+          "description": "This was a two-person university project to create a showcase website for ordering kebabs. Our only constraint was to use HTML and CSS exclusively."
+        },
+        "2203": {
+          "titre": "Secret-R",
+          "date_sortie": "2022",
+          "description": "Secret-R is a console application written in C as a two-person academic project. The goal was to create a contact directory and manage contacts stored in a CSV file."
+        },
+        "2301": {
+          "titre": "LS Santé",
+          "date_sortie": "2023",
+          "description": "This was my largest Java project. Over one semester, my teammate and I developed a decision-support application for healthcare centers. Its purpose was to select a route to a building based on distance, travel time, and reliability."
+        },
+        "2302": {
+          "titre": "BRAP Education",
+          "date_sortie": "2023",
+          "description": "Also developed at university, this four-person project aimed to give students easy access to grades, timetables, lateness and absence records, meeting notices, and warnings. Teachers could take attendance, enter grades, record lateness and absences, and issue meeting notices."
+        },
+        "2402": {
+          "titre": "Racylist",
+          "date_sortie": "2024",
+          "description": "This project involved building a shopping-list web application in a team of four as part of a Symfony course."
+        },
+        "2403": {
+          "titre": "GogoItinero",
+          "date_sortie": "2024",
+          "description": "This application uses a Google API to find the fastest route between a starting address and a destination."
+        },
+        "2404": {
+          "titre": "Pacman",
+          "date_sortie": "2024",
+          "description": "This is a Java recreation of the famous Pac-Man game, developed for a Java software quality course."
+        },
+        "2405": {
+          "titre": "PLATINE",
+          "date_sortie": "2024",
+          "description": "This was the Bachelor of Technology project with the largest development team, involving 19 developers working at the same time. The goal was to build an ERP system centralizing the university computer science department’s administrative services (timetables, grades, human and academic resources, internships, work-study programs, and more)."
+        },
+        "2406": {
+          "titre": "Codenames",
+          "date_sortie": "2024",
+          "description": "This is a recreation of the Codenames board game for a software development quality course."
+        },
+        "2502": {
+          "titre": "Ramses",
+          "date_sortie": "2025",
+          "description": "This was the most challenging project of my Bachelor of Technology program, with 19 developers working simultaneously. The goal was to take over an ERP system developed by another class that centralized the university computer science department’s administrative services, then add features and improve it."
+        },
+        "2601": {
+          "titre": "",
+          "date_sortie": "",
+          "description": ""
+        }
+      },
+      "professionnels": {
+        "titre": "Professional projects",
+        "2503": {
+          "titre": "Production line monitoring applications",
+          "date_sortie": "2024-2025",
+          "description": "During my internship and work-study program at KPI Technologie, I developed several monitoring applications for different industrial clients. These applications communicate with programmable logic controllers to control and monitor production lines. I completed a total of 12 projects for 5 industrial clients."
+        }
+      }
+    },
+    "contact": {
+      "titre": "Do you want to contact me?",
+      "sous_titre": "You can find all my contact details here:",
+      "mail": "Email address: ",
+      "linkedin": "LinkedIn profile: "
+    }
+  },
+  "footer": {
+    "content": "©2024-{annee} Loric Audin: Portfolio"
   }
 }
